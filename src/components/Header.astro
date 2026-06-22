@@ -1,0 +1,82 @@
+---
+import pointer from "../assets/pointer.png";
+---
+
+<header class="header">
+  <button
+    class="header__button"
+    onclick="window.open('https://pokeapi.co', '_blank')"
+  >
+    Покемоны API
+  </button>
+
+  <div class="header__title">
+    <img
+      class="header__title-icon"
+      src={pointer.src}
+      alt="pointer logo"
+      loading="lazy"
+    />
+    <p class="header__title-text">Нажмите на нужного покемона</p>
+  </div>
+</header>
+
+<style>
+  .header {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 150px;
+  }
+
+  .header__button {
+    padding: 7px 7px;
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Raleway", sans-serif;
+    transition: opacity 0.15s ease;
+  }
+
+  .header__button:hover {
+    opacity: 0.7;
+  }
+
+  .header__button:active {
+    opacity: 0.5;
+  }
+
+  .header__title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header__title-icon {
+    width: 24.25px;
+    height: auto;
+  }
+
+  .header__title-text {
+    color: #fff;
+    font-size: 12px;
+    max-width: 120px;
+    line-height: 100%;
+    font-weight: 600;
+  }
+
+  @media (max-width: 1280px) {
+    .header {
+      padding-inline: 40px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .header {
+      padding-inline: 20px;
+    }
+  }
+</style>

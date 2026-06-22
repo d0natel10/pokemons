@@ -1,0 +1,16 @@
+---
+import Header from '../components/Header.astro';
+import PokemonList from '../components/PokemonList.jsx';
+import Layout from '../layouts/Layout.astro';
+import { getAllPokemons } from '../lib/getPokemons.js';
+
+const pokemons = await getAllPokemons();
+---
+
+<Layout
+  title="Покемоны"
+  description="Список покемонов с характеристиками"
+>
+  <Header />
+  <PokemonList pokemons={pokemons} client:load />
+</Layout>
